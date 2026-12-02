@@ -27,5 +27,5 @@
   
 - DEMO影片:
 https://youtube.com/shorts/Ip44bSBz-KY?si=1r2elz64bko2AGYh
-- IP封裝:Block Design
+- IP:Block Design
   ![IPBD](images/IPBD.png)
