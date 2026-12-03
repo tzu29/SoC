@@ -14,7 +14,7 @@
 
 ### 2. 載入核心、Ramdisk 與裝置樹
 
-![載入核心、Ramdisk 與裝置樹](images/kernel成功載入.png)
+![載入核心、Ramdisk 與裝置樹](images/kernel.png)
 
 三項載入結果都顯示 `OK`。最後一行 `Starting kernel ...` 表示開機程式將控制權交給 Linux 核心。Ramdisk 成功載入是這一步的結果，實際根檔案系統的掛載來源可在進入命令列後查詢。
 
