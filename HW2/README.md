@@ -1,5 +1,5 @@
 # HW2：Zynq-7020 中斷與 LED 驅動
-## 1.查 Zynq-7020 SoC 技術手冊 UG585-Zynq-7000-Technical Reference Manual
+## 1. 查 Zynq-7020 SoC 技術手冊 UG585-Zynq-7000-Technical Reference Manual
 <details>
   <summary>IRQ number</summary>
   
@@ -21,7 +21,7 @@
   ![mask](images/mask1.png)  
 </details>
 
-## 2.實作
+## 2. 實作
 - AXI GPIO:Block Design
   ![BD](images/BD.png)
 
